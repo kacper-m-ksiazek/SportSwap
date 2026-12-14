@@ -1,0 +1,14 @@
+[project]
+name = "sportswap"
+version = "0.1.0"
+description = "SportSwap"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=5.2,<6",
+]
+
+[project.optional-dependencies]
+mysql = [
+    "cryptography>=51.0.1",
+    "pymysql>=1.2.4",
+]
